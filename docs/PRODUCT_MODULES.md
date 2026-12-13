@@ -1,6 +1,6 @@
 # Product modules and actual state
 
-**v2.6.0 | October 22, 2026 | Nathaniel Schroeder**
+**v2.7.0 | December 13, 2026 | Nathaniel Schroeder**
 
 The core product is a *proof-first acquisition decision workflow*. These areas are intentionally separated by release state.
 
@@ -25,11 +25,11 @@ The core product is a *proof-first acquisition decision workflow*. These areas a
 
 ## The built Auction Market Engine now has two distinct release layers
 
-**Published Auction Market Tracker v2.18.6:** Real, reviewed public auction results, dated source captures, supported equipment filters, lot counts, medians, Q1/Q3 ranges, original result-page links and device-local saved views. On-activity due captures are at most hourly, not guaranteed collection every hour with the browser closed. October 22 production acceptance: eight equipment families, 66 eligible filter cohorts, two of three source pages. The figures describe a partial source sample.
+**Published equipment finder and Auction Market Tracker, v2.91.0.** Buyers can inspect dated prices, review comparable sales and enter pickup costs. The October 22 sample of eight families and 66 eligible cohorts remains a dated partial capture. [Equipment finder](https://getavlu.com/#deal-finder) · [Auction reports](https://getavlu.com/market/comparable-sales)
 
 **Private Auction Intelligence Engine:** Source-tested policies, classified observations, cost and protected-ceiling evaluation, unknown-cost HOLD, decision/forecast snapshots, outcome/calibration records, private owner controls and backup/restore. A hosted continuous private collector and autonomous acquisition are not released.
 
-**v2.19.0 candidate:** An additional item-price graph of up to 160 anonymous reported prices from one latest capture, separate from the aggregate capture-history view. Not yet verified published.
+Buyers can request access to the underlying auction source through AvLü. [Request source access](https://getavlu.com/feedback?offer=market-source-access#feedback)
 
 [Engine architecture and exact limits](AUCTION_MARKET_ENGINE.md) · [Source/economic distinction](DIFFERENTIATION.md).
 
@@ -73,10 +73,10 @@ Read [Status Snapshot](STATUS_SNAPSHOT.md) and [Autonomy](AUTONOMY.md) for the p
 
 My earliest equipment work tracked actual auction acquisition economics for **71 inventory lines and 79 units**, with planned resale separately labeled. Public results research later examined **22 attachment outcome observations**, including 18 pallet-fork records whose weak comparability and clustering do not justify a live valuation.
 
-The broader project contains auction lot/stock research, fee translation and source provenance, attachment fitment/configuration checks, inspection evidence controls, non-executable acquisition policy and a saved Watchlist. These are not the same as **live recurring sourcing or autonomous buying**. The local, unpublished Replit v2.15.2 worktree adds market-research and inspection features that remain to be reconciled with GitHub v2.14.0.
+The project also contains auction research, attachment fitment checks, inspection controls and a saved Watchlist. The earlier workspace comparisons document the October releases. The status snapshot identifies the current buyer application.
 
 The initial buying policy is narrower than the research base: **selected non-powered compact attachments** only, and execution remains off. Root rakes, blades and pushers must be classified by their real mechanism, not just title. The September equipment field-service concept is **separate historical R&D**.
 
-[Agriculture detail](AGRICULTURAL_EQUIPMENT.md) · [Auction intelligence](AUCTION_INTELLIGENCE.md) · [Unpublished workspace status](STATUS_SNAPSHOT.md).
+[Agriculture detail](AGRICULTURAL_EQUIPMENT.md) · [Auction intelligence](AUCTION_INTELLIGENCE.md) · [Current buyer application](STATUS_SNAPSHOT.md#published-application).
 
 © 2026 Nathaniel Schroeder. All rights reserved.

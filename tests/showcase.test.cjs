@@ -1,9 +1,12 @@
-// v2.6.0 | © 2026 Nathaniel Schroeder. All rights reserved.
+// © 2026 Nathaniel Schroeder. All rights reserved.
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
 const {cases}=require('../assets/demo.js');
+const metadata = require('../package.json');
+const showcaseVersion = 'v' + metadata.version;
+const applicationVersion = 'v' + metadata.publishedApplicationVersion;
 test('three fixed fictional examples',()=> {
   assert.equal(cases.length,3);
   assert.ok(cases.every(record=>record.id.startsWith('synthetic-')));
@@ -20,7 +23,7 @@ test('gross potential is explicitly unverified',()=> {
 test('public-facing README points to real app and separates versions',()=> {
   const readme=fs.readFileSync(path.resolve(__dirname,'../README.md'),'utf8');
   assert.ok(readme.includes('https://getavlu.com'));
-  assert.ok(readme.includes('v2.18.6')&&readme.includes('v2.19.0'));
+  assert.ok(readme.includes(showcaseVersion) && readme.includes(applicationVersion));
 });
 test('proof figures are identified as synthetic or historical, not real profit',()=> {
   const readme=fs.readFileSync(path.resolve(__dirname,'../README.md'),'utf8');
@@ -51,7 +54,7 @@ test('current agricultural auction scope and public version are visible',()=> {
  const p=fs.readFileSync(path.resolve(__dirname,'../index.html'),'utf8');
  assert.match(p,/id="auctions"/);
  assert.match(p,/id="equipment"/);
- assert.match(p,/v2\.6\.0/);
+ assert.ok(p.includes(showcaseVersion));
 });
 
 test('investor model separates hypothetical recurring revenue from actual traction',()=> {
@@ -114,7 +117,7 @@ test('marketplace source is not mislabeled as an automated feed or verified sold
  assert.match(doc, /asking prices.*not|asking price.*not/i);
  assert.match(doc, /scraping|data rights|permission/i);
  assert.match(home, /does <strong>not<\/strong> currently claim a live Meta-approved API feed/);
- assert.match(home, /v2\.6\.0/);
+ assert.ok(home.includes(showcaseVersion));
 });
 
 test('v2.6 investor site provides five focused review sections and competitor reality',()=>{
@@ -163,7 +166,7 @@ test('README leads with product definition, AI distinction, then incumbent compa
 test('homepage puts both clear differentiators directly after product introduction',()=>{
  const s=fs.readFileSync(path.resolve(__dirname,'../index.html'),'utf8');
  const hero=s.indexOf('<section class="intro hero"');
- const intro=s.indexOf('I built an <strong>Auction Market Tracker',hero);
+ const intro=s.indexOf('<strong>equipment deal finder</strong>',hero);
  const first=s.indexOf('MORE THAN A GENERAL AI ANSWER',intro);
  const second=s.indexOf('DIFFERENT FOCUS FROM ESTABLISHED TOOLS',first);
  const banner=s.indexOf('showcase-investor-banner',second);
@@ -200,8 +203,8 @@ test('a real source-backed Auction Market Tracker is front and center',()=>{
  assert.ok(readme.includes('docs/AUCTION_MARKET_ENGINE.md'));
  assert.ok(readme.includes('getavlu.com/#market-engine'));
  assert.match(home,/published Auction Market Tracker|Auction Market Tracker/i);
- assert.match(home,/v2\.18\.6/);
- assert.match(home,/v2\.19\.0/);
+ assert.ok(home.includes(applicationVersion));
+ assert.match(home,/href="https:\/\/getavlu\.com\/feedback\?offer=market-source-access#feedback"/);
  assert.ok(home.indexOf('id="auctions"')<home.indexOf('id="investors"'));
 });
 test('the source facts and private capability gates stay separate',()=>{
@@ -218,11 +221,11 @@ test('investor slides show the built auction engine before hypothetical scenario
  const tour=fs.readFileSync(path.join(root,'investors.html'),'utf8');
  const pitch=fs.readFileSync(path.join(root,'pitch.html'),'utf8');
  assert.ok(tour.indexOf('Auction Market Tracker')<tour.indexOf('id="acquisition"'));
- assert.ok(tour.includes('v2.18.6') && tour.includes('v2.19.0'));
+ assert.ok(tour.includes(applicationVersion) && tour.includes('getavlu.com/#case-observations'));
  assert.equal((pitch.match(/class="pitch-slide/g)||[]).length,10);
  const slides=[...pitch.matchAll(/<div class="slide-label">([^<]+)<\/div>/g)].map(m=>m[1]);
  assert.match(slides[1],/02 \/ WHY IT IS MORE THAN AI/);
  assert.match(slides[2],/03 \/ COMPETITION/);
- assert.match(pitch,/v2\.18\.6/);
+ assert.ok(pitch.includes(applicationVersion));
  assert.match(pitch,/48,000/);
 });

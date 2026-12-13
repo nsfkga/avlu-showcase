@@ -1,6 +1,6 @@
 # AvLü™ | Built auction intelligence, not another price chatbot
 
-**Public investor differentiation | v2.6.0 | October 22, 2026**  
+**Public investor differentiation | v2.7.0 | December 13, 2026**
 **Created and owned by Nathaniel Schroeder**
 
 ## What AvLü is
@@ -15,10 +15,10 @@ The software is built around **the decision before the purchase**: what the spec
 
 | Layer | Observed engineering result | Release boundary |
 | --- | --- | --- |
-| **Public Auction Market Tracker** | Captures reviewed public auction-result evidence, groups equipment observations, displays medians, quartiles, eligible filters, date and source history | **Published application v2.18.6**, verified on October 22, 2026 |
-| **Source collection and capture controls** | Bounded, approved-source public requests, durable observation history, one due capture at most hourly on activity, lease/backoff and partial-coverage reporting | Operating for the published public tracker, not a universal around-the-clock market feed |
+| **Equipment finder and Auction Market Tracker** | Dated asks and high bids, pickup costs, sale comparisons and proof questions | Published application v2.91.0, checked December 13, 2026. [Equipment finder](https://getavlu.com/#deal-finder) |
+| **Source collection and coverage** | Approved sources, dated observations and reported coverage | Buyers can inspect report dates and request source access through AvLü. |
 | **Private Auction Intelligence Engine** | Source policies, asset/listing/observation records, conditional costs, missing-cost HOLD, forecast snapshots, private restore controls, outcomes and calibration calculations | Source and isolated verification; not production owner accepted or buying enabled |
-| **Later item-price graph** | Up to 160 anonymous, real reported prices per selected latest group, separate from capture-date history | **v2.19.0 unpublished candidate**, not the verified live version |
+| **Comparable sales** | Review eligible observations and missing sale dates | [Public comparable-sales review](https://getavlu.com/market/comparable-sales) |
 
 A real production acceptance recorded **eight equipment families, 66 filter cohorts and partial coverage of two of three source pages**. This is meaningful software/source evidence, but the coverage is source-specific and incomplete. It is not a national market sample, eight profitable trades, or independent price-prediction accuracy.
 
@@ -76,9 +76,9 @@ Those benefits require fair paid pilots, not marketing adjectives. Compare the b
 
 ## The honest product boundary
 
-- **Published:** Equipment Auction Market Tracker v2.18.6, with reviewed source observations, filters, medians, ranges and dated captures. Public capture is at most hourly **on activity**, not guaranteed while the app sleeps.
+- The published v2.91.0 finder connects each listing to its dated evidence, next check and buyer-entered costs. [Equipment finder](https://getavlu.com/#deal-finder)
 - **Developed/tested privately:** Evidence and economic gates, source policies, source records, forecasts, outcome/calibration structure and disabled private worker pathways.
-- **Under review:** v2.19.0 item-price graph with bounded anonymous numeric observations. It is not a published sales-history or general market-trend claim.
+- Individual observed prices and dated aggregate medians answer different questions. A buyer needs a comparable configuration and documented settlement to support a resale outcome.
 - **Still missing:** Broad licensed coverage, enough exact matched realized-profit cases, measured superiority to incumbent workflows, paid recurring traction and production owner acceptance.
 - **Disabled:** Binding bids, automatic purchases, private collector release and Profit Protection™.
 

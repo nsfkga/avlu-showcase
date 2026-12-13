@@ -1,6 +1,6 @@
 # AvLü™ | The Auction Market Engine I Built
 
-**Public product and investor briefing | v1.0.0 | October 22, 2026**  
+**Public product and investor briefing | v1.1.0 | December 13, 2026**
 **Creator and owner: Nathaniel Schroeder**
 
 ## What is AvLü?
@@ -9,7 +9,13 @@ AvLü is acquisition intelligence for people evaluating used vehicles, equipment
 
 **Price the purchase. Preserve the proof.** The engine is software that observes and organizes real reported auction-market activity. The broader acquisition workflow is being built to connect those observations with unit identity, fees, transport, repairs, a protected purchase ceiling, and the later result.
 
-## The built auction-market capability
+## Current buyer workflow
+
+Application **v2.91.0** connects a reported price to its machine, price type and date. Buyers can compare resale scenarios, enter pickup costs and request access to the supporting auction source. [Equipment finder](https://getavlu.com/#deal-finder) · [Source access](https://getavlu.com/feedback?offer=market-source-access#feedback)
+
+## October 2026 engineering and capture record
+
+The following sections describe the samples and release status recorded on October 22. [Current publication details](STATUS_SNAPSHOT.md#published-application)
 
 This is not a conceptual mockup. The private source contains a developed Auction Intelligence Engine; a separate **public, real-source equipment market tracker is deployed at [getavlu.com](https://getavlu.com/#market-engine)**.
 
@@ -28,7 +34,7 @@ The published tracker has verified production-read and browser evidence for thes
 
 The verified deployed code is **application v2.18.6**. This release reused existing hosting and was checked for public/private route separation, exact asset versions and anonymous read-only access. Public source-price observations were not converted into private owner documents or actual trade profits.
 
-### Auction price-by-lot view: newer v2.19.0 candidate
+### October v2.19.0 price-by-lot candidate
 
 A later, **unpublished v2.19.0 candidate** adds a graph of **up to 160 anonymous individual reported auction prices** from the latest capture in each selected group. It separates two views:
 

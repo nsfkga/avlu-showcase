@@ -12,7 +12,7 @@ AvLü has accumulated substantial private CI, browser, runtime and policy testin
 | Isolated PostgreSQL raw restore | Passed with the actual storage adapter and disposable data | Production owner backup or disaster recovery |
 | Raw-State Attestor | Source and unit tests passed; all 7 related PR workflows and 5 observed post-merge checks passed | Attestor execution on production or presence of a live raw backup |
 | Source / Watchlist tests | Synthetic history, revision conflict, import, export, privacy and PostgreSQL flows passed in recorded CI | Confirmed real owner sign-in/save/export on deployed v2.14.0 |
-| Published public access boundary | Last verified v2.13.0 recorded **118 anonymous production checks** and additional expected private-route denials | All authenticated data privacy and caching behavior |
+| October public access check | The v2.13.0 release recorded **118 anonymous production checks** and expected private-route denials. [Current release](STATUS_SNAPSHOT.md#published-application) | All authenticated data privacy and caching behavior |
 | Public user-journey verification | Recorded browser testing included research, contact and demo journeys | Paid customer adoption |
 | Accessibility | Recorded browser suites included desktop, phone and automated accessibility scans with no reported issues in passing runs | Full manual accessibility testing on all devices |
 | Shadow acquisition | Non-executable source and server controls tested | Accepted live transaction adapter, kill-switch operation or authority to send bids |
@@ -38,7 +38,7 @@ I can provide narrower implementation evidence confidentially after reviewer sco
 
 ## Newer equipment and market-research source tests
 
-The separate **Replit v2.15.2 unpublished source** has a recorded passing local `npm run check`, 25 changed JavaScript syntax checks, **12 fictional market-research unit tests**, **17 inspection assertions** and **seven expected-error cases**. It is not safely integrated with the private GitHub v2.14.0 line and has not completed full production acceptance.
+The October v2.15.2 workspace recorded a passing syntax check, 12 fictional market-research unit tests, 17 inspection assertions and seven expected-error cases. Those tests covered the workspace reviewed at the time.
 
 The auction business records prove source and some acquisition-cost facts, not modeled realized profit. The 18 public pallet-fork result observations are not an accepted fully calibrated comparison cohort. Real adoption, paid deals and purchase execution do not follow from synthetic test passes.
 

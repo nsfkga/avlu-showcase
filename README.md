@@ -1,6 +1,6 @@
 # AvLü™ | Purchase intelligence for Marketplace, equipment, and auctions
 
-**Public investor and technical showcase | v2.6.0 | October 22, 2026**  
+**Public investor and technical showcase | v2.7.0 | December 13, 2026**
 **Created and owned by Nathaniel Schroeder**
 
 [Investor tour](investors.html) · [Working prototype](https://getavlu.com) · [Printable pitch](pitch.html) · [Competitive assessment](docs/COMPETITIVE_MATRIX.md) · [Pricing](docs/PRICING_REVENUE.md) · [Funding plan](docs/FUNDING_PLAN.md)
@@ -9,12 +9,12 @@
 
 **I built AvLü to help buyers decide what inventory is worth pursuing, what the entire acquisition would cost and what evidence they still need before committing capital.** It supports used vehicles, agricultural equipment and attachments discovered on **Facebook Marketplace, at auctions, from dealers and through private sellers**.
 
-The project now has **two concrete auction-market components**:
+In the published **v2.91.0** application, a buyer can follow a machine from the listing to the evidence needed for an offer.
 
-1. **A published Auction Market Tracker** at [getavlu.com](https://getavlu.com/#market-engine). It presents actual *reported* auction-result observations with equipment filters, dated captures, sample sizes, median and price-range context, and original source links. It is software operating on real market observations, not a fictional AI-generated pricing chart.
-2. **A separately developed private Auction Intelligence Engine** for source policies, recorded observations, conditional all-in acquisition costs, explicit **HOLD** decisions, frozen forecasts and separate outcome records. Its source tests have passed, but full private-owner production acceptance and automatic purchasing are **not released**.
+1. **The equipment deal finder** shows each recorded ask or bid, its date and the next item to verify. Buyers can compare resale scenarios and enter their own pickup and repair costs. [Equipment finder](https://getavlu.com/#deal-finder) · [Dated buying cases](https://getavlu.com/#case-observations)
+2. **The published Auction Market Tracker** shows reported auction results, date coverage and sample sizes. A buyer can inspect comparable sales or request source access through AvLü. [Market tracker](https://getavlu.com/#market-engine) · [Comparable sales](https://getavlu.com/market/comparable-sales) · [Request source access](https://getavlu.com/feedback?offer=market-source-access#feedback)
 
-**Price the purchase. Preserve the proof.** A low auction result only becomes a worthwhile opportunity after configuration, condition, buyer fees, freight, reconditioning and a credible exit are considered.
+3. **The private acquisition engine** records cost assumptions, missing proof, HOLD decisions and later outcomes. A sale receipt is needed to establish actual proceeds.
 
 [See the built Auction Market Engine](docs/AUCTION_MARKET_ENGINE.md) · [Open the published tracker](https://getavlu.com/#market-engine) · [Current release boundaries](docs/STATUS_SNAPSHOT.md).
 
@@ -22,12 +22,12 @@ The project now has **two concrete auction-market components**:
 
 **An AI answer can estimate a price. AvLü has a market-data process and a decision record behind the number.**
 
-- **Actual observed market activity:** The public tracker uses a bounded collector of reviewed auction-result pages. It stores dated observations, distinguishes the capture date from the auction date, and shows only supported categories and price statistics. A user can review the source instead of relying on a fabricated answer.
+- **Actual observed market activity:** The public tracker uses a bounded collector of reviewed auction-result pages. It stores dated observations, distinguishes the capture date from the auction date, and shows only supported categories and price statistics. Buyers can inspect the dated observation and request the supporting source through AvLü.
 - **Evidence before economics:** The private evaluator distinguishes asks, bids, reported auction hammer results and verified completed resales. An unknown acquisition expense stays **unknown**, not zero. Required missing costs can produce **HOLD** rather than a false buying ceiling.
 - **A repeatable record:** Source policies, revisioned observations, decision-time forecasts and later separately documented trade outcomes are designed to remain traceable across repeated reviews. That is operational software, not a prompt pasted into a new conversation.
 - **Visible limitations:** A chart median is not a universal valuation, and a reported auction price is not a buyer's paid invoice or a reseller's earned profit. The engine keeps those differences explicit.
 
-The public market collection works **at most hourly on activity**, not as a guaranteed always-on commercial feed. User-device alerts are opt-in and do not send messages when the browser is closed. Additional sources, actual realized-profit calibration and automated purchases remain gated.
+The tracker reports the dates and coverage of its retained observations. Refresh timing depends on the source. Saved device alerts are opt-in. [Auction market reports](https://getavlu.com/market/comparable-sales)
 
 **The advantage to test:** verification before valuation, followed by an informed acquisition decision. AI can assist the process; the value of AvLü is the maintained, evidence-controlled workflow and the time and risk it could save a recurring buyer.
 
@@ -70,8 +70,8 @@ Research categories include root rakes, pallet forks, buckets, blades, snow push
 
 | Area | Recorded position | Interpretation |
 | --- | --- | --- |
-| Published Auction Market Tracker | **Application v2.18.6**, verified October 22, 2026 | Real reported auction-result data, equipment filters, capture inspection, price ranges, source dates and locally saved views |
-| Private development | GitHub main v2.16.0; separate v2.18.6 auction release and v2.19.0 candidate | Source and deployment approvals must be treated separately |
+| Published equipment deal finder and Auction Market Tracker | Application **v2.91.0**, checked December 13, 2026 | Dated buying cases, per-item resale scenarios, pickup charges and retained auction comparisons. [Live application status](https://getavlu.com/api/health) |
+| Public showcase | v2.7.0 | Independently authored product tour, fictional demo and investor materials. The working application has its own release history. |
 | Owner Resale and private Auction Intelligence | Preserved private development branches and source-tested logic | Forecast/decision history exists; authenticated owner deployment, buying and autonomous-worker release remain gated |
 | Historical arithmetic audit | 150 rows; zero reported mismatches; seven advanced for further investigation | Calculation consistency for audited inputs, not trading profit |
 | Synthetic regression | 2,000 fictional cases and 48,000 passing assertions | Software testing, not real acquisitions |
@@ -101,13 +101,11 @@ The first commercial test is a founder-led path from 50 qualified buyers to 15 d
 
 Equipment Service Readiness and Recovery examines machine configuration, parts, technician preparation, and confirmed field-service recovery. It remains a separate R&D track, not a deployed dealer-service product. The current acquisition focus and automotive support remain intact. [Service research](docs/AG_SERVICE_READINESS_RND.md).
 
-## Published tracker versus next version
+## What to try in the published application
 
-The **latest verified public release is v2.18.6**, tested with eight equipment families and 66 eligible filter cohorts in one dated capture, with **two of three source pages** covered. That partial-source count must not be treated as market-wide coverage.
+Open the Pemberton and Silverado buying records to compare seller asks and high bids by date. On the pickup worksheet, enter a premium or an explicit zero and leave freight blank until a quote arrives. The receipt identifies which charges have been priced. [Buying cases](https://getavlu.com/#case-observations) · [Pickup worksheet](https://getavlu.com/guides/pickup-costs#pickup-worksheet)
 
-The **v2.19.0 candidate is not yet published** in the reviewed evidence. It adds a separate view of up to 160 individual anonymous reported auction prices per supported group at the latest capture; it does not pretend that source-page order is a time trend or that mixed equipment lots are automatically comparable. Historical capture medians remain separately labeled.
-
-[Engine release details](docs/AUCTION_MARKET_ENGINE.md).
+The October 22 tracker capture recorded eight equipment families and 66 eligible filter cohorts across two of three source pages. Those figures describe that capture. The status snapshot keeps it alongside the December application release. [Status snapshot](docs/STATUS_SNAPSHOT.md)
 
 ## Read deeper
 

@@ -1,32 +1,43 @@
-# AvLü™ | Dated project and public tracker status
+# AvLü™ | Application and showcase status
 
-**Snapshot: October 22, 2026 | Public showcase v2.6.0**  
+**Checked December 13, 2026 | Public showcase v2.7.0**
 **Owner: Nathaniel Schroeder**  
 **This is a release/evidence snapshot, not a live database report.**
 
-## Published public Auction Market Tracker
+## Published application
 
-| Component | Last verified status |
+The working site served **AvLü v2.91.0** on December 13, 2026. Open an equipment listing to inspect the recorded price, model resale scenarios and identify the next check. The investor showcase tracks its own version. [Live application status](https://getavlu.com/api/health) · [Equipment finder](https://getavlu.com/#deal-finder)
+
+| What to inspect | Where to open it |
+| --- | --- |
+| Compare a seller's asking prices with the high bids on a different machine, with a date and price type for each observation. | [Pemberton and Silverado buying cases](https://getavlu.com/#case-observations) |
+| Check which charges have a price, which are explicitly zero and which still need a quote. | [Pickup worksheet](https://getavlu.com/guides/pickup-costs#pickup-worksheet) |
+| Inspect retained auction observations and request access to the underlying source. | [Comparable sales](https://getavlu.com/market/comparable-sales) · [Request source access](https://getavlu.com/feedback?offer=market-source-access#feedback) |
+| Find a field worksheet for the machine under review. | [Equipment buyer guides](https://getavlu.com/guides) |
+
+## October 22 tracker sample
+
+| Component | Evidence recorded on October 22, 2026 |
 | --- | --- |
 | Published application | **v2.18.6** on [getavlu.com](https://getavlu.com/#market-engine), verified October 22, 2026 |
 | Public tracker | Source-linked, real reported auction-result observations, equipment families/filtered cohorts, lot counts, medians, quartiles, dates, capture inspection and locally saved views |
 | Example verified production capture | **Eight families, 66 eligible filter cohorts, two of three source pages**. Explicitly partial, source-specific coverage |
 | Public source capture | **At most once per hour on app activity**, using a persistent due-time lease, partial/error flags and backoff; minute-level browser read checks while visible |
 | Saved views/alerts | Device-local opt-in; no promise of email/push notifications when the browser is closed |
-| Provenance | Public result-page URLs, observation dates, auction-date context; **reported hammer evidence**, not buyer settlement or unit-level resale profit |
+| Provenance | Observation dates, auction-date context and reported hammer evidence. Paid settlements and reseller proceeds require their own records. |
 | Deployment verification | Exact deployed public assets, anonymous route permissions, denied private access and public POST rejection passed for v2.18.6 |
 
 The public collector is intentionally bounded. Published capture history can extend to one year only as **real observations accumulate**. Different lot configurations and changing sample mixes prevent treating a reported category median as an individualized appraisal.
 
 [Built engine evidence](AUCTION_MARKET_ENGINE.md) · [Published tracker](https://getavlu.com/#market-engine).
 
-## Newer v2.19.0 Auction Price Graph
+## October v2.19.0 price graph candidate
 
 A separate **v2.19.0 private source candidate**, not the verified published release, adds up to **160 anonymous individual reported result prices** for the latest capture of each eligible group, alongside a separate dated-median capture history.
 
 The item-price list is ordered by source page and numeric lot, **not a price trend over time or a validated matched comparable set**. The candidate retains actual prior aggregate history without reconstructing missing lot-level history. Its source collector proposes more rotating result pages under the existing hourly limits. Local/browser and source tests were recorded; check the exact candidate and publication receipts before describing it as live.
 
-## Private Auction Intelligence Engine
+## Private engine evidence recorded in October
 
 The private implementation includes **asset/listing/observation and source-policy records, cost scenarios, forecast and decision snapshots, public result adapters, calibrated-outcome data structures, owner revision controls, backup/restore and bounded scheduler/worker logic**.
 
@@ -44,7 +55,7 @@ A source-tested internal workflow is different from a private production release
 
 ## Source history versus published application
 
-The **GitHub main application baseline is v2.16.0** in the dated private engineering record, with later mechanic/inspection source changes. Public deployment v2.18.6 is tracked through a separate auction feature branch and verified published assets. The v2.19.0 candidate is later source work, not confirmed deployed.
+In the October record the private default branch was at v2.16.0, the public tracker was at v2.18.6, and v2.19.0 was a candidate. The current public application is identified in the December publication entry above.
 
 Replit's earlier source lineage has been preserved/reconciled in the private project. Do not treat a local commit, passing CI run, or merged source branch alone as published owner functionality.
 
@@ -65,7 +76,7 @@ The existing outcome-linked and actual-economics gates are incomplete. The publi
 ## What the next milestones actually are
 
 1. **Protect data permissions:** validate approved source terms and costs before expanding beyond the current reviewed auction source.
-2. **Verify the v2.19.0 candidate separately:** maintain item-price versus capture-history semantics, keyboard access, read-only public rules and exact deployment evidence.
+2. Verify the deployed version, keyboard access and dated observations for each new public release.
 3. **Complete owner acceptance for the private engine:** source and privacy review, database backup/restore, owner login/save/reload/export and controls for worker activation.
 4. **Pilot against existing tools:** demonstrate time and cost value for one independent-buyer category; measure errors, false HOLDs and repeat willingness to pay.
 5. **Obtain matched realized outcomes:** preserve exact paid acquisition, costs and actual resale receipts before calibrating profit estimates.

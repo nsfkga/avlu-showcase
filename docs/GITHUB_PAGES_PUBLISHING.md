@@ -1,8 +1,8 @@
 # AvLü™ GitHub Pages publishing
 
-**Source readiness v2.6.0 | October 22, 2026 | Owner: Nathaniel Schroeder**
+**Source readiness v2.7.0 | December 13, 2026 | Owner: Nathaniel Schroeder**
 
-**Two different websites:** The working product's **Auction Market Tracker v2.18.6 is published on [getavlu.com](https://getavlu.com/#market-engine)**. This GitHub showcase's separate static investor site is only prepared for GitHub Pages until independent hosted-site publication is verified. Publishing either must not redirect or overwrite the other.
+The working AvLü application v2.91.0 runs at getavlu.com. This repository contains the separate static showcase. Its link and build checks cover the files prepared for GitHub Pages. [Application status](https://getavlu.com/api/health) · [Equipment finder](https://getavlu.com/#deal-finder)
 
 ## What this means
 

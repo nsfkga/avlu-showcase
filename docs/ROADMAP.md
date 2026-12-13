@@ -74,7 +74,7 @@ I need a **narrow source-and-outcome pilot** that measures improvement against a
 
 ## Auction and agriculture: next controlled work
 
-1. **Preserve the existing code lines:** reconcile the unpublished Replit v2.15.2 inspection/market-research worktree with GitHub v2.14.0 without overwriting owner data, then run release and production-owner acceptance gates before publication.
+1. The October roadmap called for reconciling the private application history. The December status snapshot records the current buyer application and links to its deployed version. [Release status](STATUS_SNAPSHOT.md#published-application)
 2. **Build a traceable lot history:** exact auction event, lot, model/serial/configuration, observed amount, date, sale status and source terms.
 3. **Normalize actual costs:** paid hammer or acquisition amount, buyer premium, applicable taxes, payment fees, loadout, freight, recon and holding where verified. Missing material components must remain unknown.
 4. **Recover matched completed sales:** actual resale proceeds and selling expenses attributable to the exact acquired unit, not retail asking prices.

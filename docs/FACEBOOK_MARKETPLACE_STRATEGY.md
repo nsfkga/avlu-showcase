@@ -41,7 +41,7 @@ My private application already includes **Facebook Marketplace in both vehicle a
 - Access to actual transaction receipts for Marketplace listings simply because they are marked "sold".
 - Permission to commercialize harvested Facebook user data or seller photos without appropriate rights.
 
-Some later private market-research components are in a **staged, protected, unmerged development branch**, not the last verified production application. The current public showcase is not a working Facebook integration.
+The October review assessed a protected market-research branch. The current buyer workflow accepts a listing supplied by the buyer. A recurring Marketplace feed would require separate source permission. [Current application status](STATUS_SNAPSHOT.md#published-application)
 
 ## Marketplace and data rights
 

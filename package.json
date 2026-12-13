@@ -1,8 +1,9 @@
 {
   "name": "avlu-showcase",
-  "version": "2.6.0",
+  "version": "2.7.0",
+  "publishedApplicationVersion": "2.91.0",
   "private": true,
-  "description": "AvLü public investor showcase of a published equipment Auction Market Tracker and private acquisition intelligence",
+  "description": "Public showcase of the AvLü equipment deal finder, auction market history and buyer cost review",
   "author": "Nathaniel Schroeder",
   "scripts": {
     "test": "node --test tests/showcase.test.cjs tests/investor-experience.test.cjs",

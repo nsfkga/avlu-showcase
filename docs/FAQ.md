@@ -1,6 +1,6 @@
 # AvLü™ frequently asked questions
 
-**v2.3.0 | October 15, 2026 | Nathaniel Schroeder**
+**v2.3.1 | December 13, 2026 | Nathaniel Schroeder**
 
 ### Does AvLü use Facebook Marketplace?
 
@@ -34,7 +34,7 @@ No verified paying customer count or contracted ARR is supported here. A modeled
 
 ### Is AvLü an actual application or an idea?
 
-There is a working private application and a public website at https://getavlu.com. The latest verified published application is v2.13.0. The privately maintained source has later tested features that have not all passed production publication and owner acceptance.
+The public equipment finder served v2.91.0 on December 13, 2026. Buyers can inspect dated asks and bids, compare resale scenarios and price pickup costs. Owner workflows require separate access. [Equipment finder](https://getavlu.com/#deal-finder) · [Live version](https://getavlu.com/api/health)
 
 ### Does AvLü already find and buy profitable equipment automatically?
 

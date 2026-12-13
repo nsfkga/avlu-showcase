@@ -1,14 +1,14 @@
 # Auction and equipment data automation | Future operating model
 
-**Public market and automation research v1.2.0 | October 22, 2026 | Nathaniel Schroeder**
+**Public market and automation research v1.3.0 | December 13, 2026 | Nathaniel Schroeder**
 
 ## What is published now, versus the next autonomy milestone
 
-**Already published:** A bounded, fixed-source public auction-results collector and Auction Market Tracker v2.18.6. It captures actual reported result prices at most hourly **on app activity**, keeps dated medians and source links, and exposes incomplete coverage. The capture's eight observed equipment families and 66 filter cohorts are source-specific rather than a claim of universal market completeness. Saved views/alerts are device-local.
+**Published buyer application.** In v2.91.0, the tracker shows dated auction observations and sample coverage. Buyers can request supporting source access through AvLü. The October 22 sample covered eight equipment families and 66 cohorts. [Auction market reports](https://getavlu.com/market/comparable-sales) · [Source access](https://getavlu.com/feedback?offer=market-source-access#feedback)
 
 **Private source tested, not owner-released:** Auction Intelligence source-policy control, classified observations, non-executable complete-cost review and HOLD decisions, recorded forecasts/outcomes, revisioned storage, private restore and bounded scheduler/worker logic.
 
-**Not yet published:** v2.19.0 individual reported price view, which preserves latest-capture price samples separately from dated aggregate history. Additional source rights, hosted private worker release and actual profitable acquisitions remain outstanding.
+At the October 22 checkpoint, the v2.19.0 item-price graph was still a candidate. A reported lot price and an aggregate capture median have different meanings. [Current application status](STATUS_SNAPSHOT.md#published-application)
 
 **Never infer:** A published auction hammer observation is not the buyer's paid settlement, seller proceeds, or verified resale net profit.
 
@@ -20,7 +20,7 @@ AvLü should eventually monitor **authorized equipment and vehicle sources** rep
 
 This is the larger idea behind the Inventory Watchlist. The **published Watchlist v1.0.0** is an owner-facing saved research interface; it is **not evidence that recurring external-source ingestion has been installed or is always synchronizing**.
 
-A separate Replit **v2.15.2 local workspace** contains additional unpublished protected inspection and market-research workflow code, including observation, persistence and deduplication work. That line of development must be preserved and reconciled with GitHub v2.14.0 before any publication. It does not prove live source data collection.
+The October workspace review covered protected inspection, market research, persistence and deduplication. Its test results described that workspace.
 
 ## Two source categories with different permissions
 

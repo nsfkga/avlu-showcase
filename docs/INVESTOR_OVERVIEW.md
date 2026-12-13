@@ -1,6 +1,6 @@
 # AvLü™ | The investment case
 
-**Investor message revision v2.6.0 | October 22, 2026**  
+**Investor message revision v2.7.0 | December 13, 2026**
 **Founder and owner: Nathaniel Schroeder**
 
 ## What AvLü is
@@ -15,14 +15,14 @@
 
 General AI can interpret listings and calculate conditional margins. AvLü has already built a **repeatable, source-linked market observation process** rather than relying on a generated price.
 
-- **Observed, attributable prices:** Published source observations are classified as reported auction hammer results with capture dates, source links and clear sample limitations.
+- Published auction observations include their dates, price type and sample limits. Buyers can request the underlying source through AvLü.
 - **Physical and economic proof gates:** The source-tested private engine distinguishes price types and can HOLD when required identity, condition or purchase-cost evidence remains unknown.
 - **Review history and outcomes:** Original forecasts, decision records and completed-trade inputs are different data types, allowing later comparison without changing the historical prediction.
-- **Controlled source operation:** Public captures run at most hourly on activity, with durable leases and partial-source visibility. This is a managed workflow, not unrestricted automated browsing.
+- The public reports show observation dates and sample sizes. Available coverage depends on the source.
 
 As of October 22, 2026, the **published v2.18.6 tracker** had recorded eight equipment families and 66 eligible filter cohorts in a real production acceptance, with two of three source pages covered. Those are real observations in a **partial, source-specific sample**, not 66 verified transactions by AvLü.
 
-The broader private acquisition engine is source-tested but not fully owner-accepted or authorized to execute purchases. A later **v2.19.0** individual reported-price chart remains an unpublished candidate.
+The published v2.91.0 finder connects listing observations to buyer-entered resale scenarios and pickup costs. Private underwriting and customer outcomes require their own evidence. [Buying cases](https://getavlu.com/#case-observations) · [Release status](STATUS_SNAPSHOT.md#published-application)
 
 [Full built engine overview](AUCTION_MARKET_ENGINE.md).
 
@@ -55,7 +55,7 @@ The next commercial test is a paid comparison against the buyer's existing proce
 | Evidence | Meaning |
 | --- | --- |
 | Working web prototype and private owner baseline | A developed application, not every later feature deployed |
-| Published Auction Market Tracker v2.18.6 | Real reported public auction-price observations, dated filters and price context; complete private acquisition engine separately gated |
+| Published equipment finder and Auction Market Tracker v2.91.0 | Dated price evidence, comparable sales, buyer scenarios and pickup cost estimates. |
 | Verified October 22 partial capture | Eight observed families, 66 eligible cohorts, two of three source pages; not a nationwide price survey |
 | 150-row historical audit; zero reported arithmetic mismatches | Consistent calculations for the audited inputs |
 | 2,000 fictional regression cases; 48,000 assertions | Software QA, not actual trades |
