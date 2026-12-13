@@ -1,15 +1,18 @@
 # AvLü™ | Application and showcase status
 
-**Checked December 13, 2026 | Public showcase v2.7.0**
+**Checked December 13, 2026 | Public showcase v2.8.0**
 **Owner: Nathaniel Schroeder**  
 **This is a release/evidence snapshot, not a live database report.**
 
 ## Published application
 
-The working site served **AvLü v2.91.0** on December 13, 2026. Open an equipment listing to inspect the recorded price, model resale scenarios and identify the next check. The investor showcase tracks its own version. [Live application status](https://getavlu.com/api/health) · [Equipment finder](https://getavlu.com/#deal-finder)
+The working site served **AvLü v2.92.0** on December 13, 2026. Open an equipment listing to inspect the recorded price, model resale scenarios and identify the next check. The investor showcase tracks its own version. [Live application status](https://getavlu.com/api/health) · [Equipment finder](https://getavlu.com/#deal-finder)
 
 | What to inspect | Where to open it |
 | --- | --- |
+| Compare a machine’s asking price or high bid with your budget and see the dollar difference before other costs. | [Equipment finder](https://getavlu.com/#deal-finder) |
+| See the parts, labor and other charges on a written quote. A blank field stays unpriced and a recorded zero displays $0. | [Dealer quotes](https://getavlu.com/dealer-validation.html) |
+| Open a month or quarter to inspect its lot count. Thin samples have striped bars and withhold the median. | [Auction price history](https://getavlu.com/market/auction-price-history#period-volume) |
 | Compare a seller's asking prices with the high bids on a different machine, with a date and price type for each observation. | [Pemberton and Silverado buying cases](https://getavlu.com/#case-observations) |
 | Check which charges have a price, which are explicitly zero and which still need a quote. | [Pickup worksheet](https://getavlu.com/guides/pickup-costs#pickup-worksheet) |
 | Inspect retained auction observations and request access to the underlying source. | [Comparable sales](https://getavlu.com/market/comparable-sales) · [Request source access](https://getavlu.com/feedback?offer=market-source-access#feedback) |

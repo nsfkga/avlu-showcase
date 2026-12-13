@@ -3,6 +3,10 @@
 **Owner: Nathaniel Schroeder**  
 All public showcase releases follow Semantic Versioning.
 
+## [2.8.0] - 2026-12-13
+
+Updated the investor tour, pitch and release guides for the published v2.92.0 application. Buyers can inspect a machine’s price against their budget, compare a dealer’s quote with its allowance, and follow each period’s lot count into the auction evidence.
+
 ## [2.7.0] - 2026-12-13
 
 Updated the showcase homepage, investor tour, printable pitch and release guides for the published v2.91.0 application. Visitors can open the equipment finder, the dated buying cases, the pickup worksheet and the first-party source access request. The October tracker sample remains dated. Public checks cover the application version on each entry page.

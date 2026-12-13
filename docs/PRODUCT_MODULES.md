@@ -1,6 +1,6 @@
 # Product modules and actual state
 
-**v2.7.0 | December 13, 2026 | Nathaniel Schroeder**
+**v2.8.0 | December 13, 2026 | Nathaniel Schroeder**
 
 The core product is a *proof-first acquisition decision workflow*. These areas are intentionally separated by release state.
 
@@ -25,7 +25,7 @@ The core product is a *proof-first acquisition decision workflow*. These areas a
 
 ## The built Auction Market Engine now has two distinct release layers
 
-**Published equipment finder and Auction Market Tracker, v2.91.0.** Buyers can inspect dated prices, review comparable sales and enter pickup costs. The October 22 sample of eight families and 66 eligible cohorts remains a dated partial capture. [Equipment finder](https://getavlu.com/#deal-finder) · [Auction reports](https://getavlu.com/market/comparable-sales)
+**Published equipment finder and Auction Market Tracker, v2.92.0.** Buyers can inspect dated prices, review comparable sales and enter pickup costs. The October 22 sample of eight families and 66 eligible cohorts remains a dated partial capture. [Equipment finder](https://getavlu.com/#deal-finder) · [Auction reports](https://getavlu.com/market/comparable-sales)
 
 **Private Auction Intelligence Engine:** Source-tested policies, classified observations, cost and protected-ceiling evaluation, unknown-cost HOLD, decision/forecast snapshots, outcome/calibration records, private owner controls and backup/restore. A hosted continuous private collector and autonomous acquisition are not released.
 

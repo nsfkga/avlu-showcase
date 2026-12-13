@@ -4,7 +4,7 @@
 
 ## The published Auction Market Tracker
 
-The published v2.91.0 finder and market reports show recorded asks, high bids, dates and comparable-sale coverage. Buyers can request the supporting auction source through AvLü. [Equipment finder](https://getavlu.com/#deal-finder) · [Comparable sales](https://getavlu.com/market/comparable-sales)
+The published v2.92.0 finder and market reports show recorded asks, high bids, dates and comparable-sale coverage. Buyers can request the supporting auction source through AvLü. [Equipment finder](https://getavlu.com/#deal-finder) · [Comparable sales](https://getavlu.com/market/comparable-sales)
 
 Production acceptance recorded eight families and 66 eligible cohorts from two of three source pages. This is a partial, source-specific sample, not a market-wide appraisal. Bounded capture happens no more than hourly on app activity, with the last stored snapshot available for read-only viewing.
 

@@ -1,6 +1,6 @@
 # AvLü™ | Purchase intelligence for Marketplace, equipment, and auctions
 
-**Public investor and technical showcase | v2.7.0 | December 13, 2026**
+**Public investor and technical showcase | v2.8.0 | December 13, 2026**
 **Created and owned by Nathaniel Schroeder**
 
 [Investor tour](investors.html) · [Working prototype](https://getavlu.com) · [Printable pitch](pitch.html) · [Competitive assessment](docs/COMPETITIVE_MATRIX.md) · [Pricing](docs/PRICING_REVENUE.md) · [Funding plan](docs/FUNDING_PLAN.md)
@@ -9,7 +9,7 @@
 
 **I built AvLü to help buyers decide what inventory is worth pursuing, what the entire acquisition would cost and what evidence they still need before committing capital.** It supports used vehicles, agricultural equipment and attachments discovered on **Facebook Marketplace, at auctions, from dealers and through private sellers**.
 
-In the published **v2.91.0** application, a buyer can follow a machine from the listing to the evidence needed for an offer.
+In the published **v2.92.0** application, a buyer can compare a listing’s price with a delivered budget, check a written quote line by line and open the lot counts behind an auction period. [Dealer quote](https://getavlu.com/dealer-validation.html) · [Auction price history](https://getavlu.com/market/auction-price-history#period-volume)
 
 1. **The equipment deal finder** shows each recorded ask or bid, its date and the next item to verify. Buyers can compare resale scenarios and enter their own pickup and repair costs. [Equipment finder](https://getavlu.com/#deal-finder) · [Dated buying cases](https://getavlu.com/#case-observations)
 2. **The published Auction Market Tracker** shows reported auction results, date coverage and sample sizes. A buyer can inspect comparable sales or request source access through AvLü. [Market tracker](https://getavlu.com/#market-engine) · [Comparable sales](https://getavlu.com/market/comparable-sales) · [Request source access](https://getavlu.com/feedback?offer=market-source-access#feedback)
@@ -70,8 +70,8 @@ Research categories include root rakes, pallet forks, buckets, blades, snow push
 
 | Area | Recorded position | Interpretation |
 | --- | --- | --- |
-| Published equipment deal finder and Auction Market Tracker | Application **v2.91.0**, checked December 13, 2026 | Dated buying cases, per-item resale scenarios, pickup charges and retained auction comparisons. [Live application status](https://getavlu.com/api/health) |
-| Public showcase | v2.7.0 | Independently authored product tour, fictional demo and investor materials. The working application has its own release history. |
+| Published equipment deal finder and Auction Market Tracker | Application **v2.92.0**, checked December 13, 2026 | Dated buying cases, per-item resale scenarios, pickup charges and retained auction comparisons. [Live application status](https://getavlu.com/api/health) |
+| Public showcase | v2.8.0 | Independently authored product tour, fictional demo and investor materials. The working application has its own release history. |
 | Owner Resale and private Auction Intelligence | Preserved private development branches and source-tested logic | Forecast/decision history exists; authenticated owner deployment, buying and autonomous-worker release remain gated |
 | Historical arithmetic audit | 150 rows; zero reported mismatches; seven advanced for further investigation | Calculation consistency for audited inputs, not trading profit |
 | Synthetic regression | 2,000 fictional cases and 48,000 passing assertions | Software testing, not real acquisitions |
