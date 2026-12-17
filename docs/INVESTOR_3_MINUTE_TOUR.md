@@ -1,9 +1,9 @@
 # AvLü™ | Three-minute investor reading guide
 
-**Public investor material | v2.9.0 | December 16, 2026**
+**Public investor material | v2.10.0 | December 16, 2026**
 **Founder and owner: Nathaniel Schroeder**
 
-Start with the two dated buying cases in the published v2.93.0 finder. Compare a dated asking price with a reported high bid, then enter a profit target and inspect the required resale price after fees. [Buying cases](https://getavlu.com/#case-observations) · [Release status](STATUS_SNAPSHOT.md#published-application)
+Start with the two dated buying cases in the published v2.94.0 finder. Compare a dated asking price with a reported high bid, then enter a buyer discount to see how much of the illustrative resale profit remains. [Resale guide](https://getavlu.com/guides/resale#offer-discount) · [Buying cases](https://getavlu.com/#case-observations) · [Release status](STATUS_SNAPSHOT.md#published-application)
 
 ## Three minutes
 

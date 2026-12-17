@@ -3,6 +3,10 @@
 **Owner: Nathaniel Schroeder**  
 All public showcase releases follow Semantic Versioning.
 
+## [2.10.0] - 2026-12-16
+
+The public tour links to the v2.94.0 resale, loader fit and audio guides. Auction examples show how to inspect a model’s sample size or compare the evidence for two months. [Published examples](docs/STATUS_SNAPSHOT.md#published-application)
+
 ## [2.9.0] - 2026-12-16
 
 The public investor tour now opens the resale target calculator, the field checklist, and sample coverage in auction comparisons. The working application is v2.93.0. [Live application](https://getavlu.com) · [Public examples](docs/STATUS_SNAPSHOT.md#published-application)

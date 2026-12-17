@@ -34,7 +34,7 @@ No verified paying customer count or contracted ARR is supported here. A modeled
 
 ### Is AvLü an actual application or an idea?
 
-The public equipment finder served v2.93.0 on December 16, 2026. Buyers can inspect dated asks and bids, compare resale scenarios and price pickup costs. Owner workflows require separate access. [Equipment finder](https://getavlu.com/#deal-finder) · [Live version](https://getavlu.com/api/health)
+The public equipment finder served v2.94.0 on December 16, 2026. Buyers can inspect dated asks and bids, compare resale scenarios and price pickup costs. Owner workflows require separate access. [Equipment finder](https://getavlu.com/#deal-finder) · [Live version](https://getavlu.com/api/health)
 
 ### Does AvLü already find and buy profitable equipment automatically?
 

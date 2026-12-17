@@ -1,12 +1,12 @@
 # Start here | AvLü™ technical and venture review
 
-**v2.9.0 | December 16, 2026 | Nathaniel Schroeder**
+**v2.10.0 | December 16, 2026 | Nathaniel Schroeder**
 
 I created this public repository so an advisor can judge the seriousness of AvLü without being granted my implementation, data, source history or customer records.
 
 ## Start with a buying case
 
-Open the equipment finder in **AvLü v2.93.0**. Compare the dated Pemberton asking prices with the Silverado high bids, then compare the selected machines’ cost lines or take a field checklist to the inspection. [Equipment finder](https://getavlu.com/#deal-finder) · [Buying cases](https://getavlu.com/#case-observations) · [Current status](STATUS_SNAPSHOT.md#published-application)
+Open the equipment finder in **AvLü v2.94.0**. Compare the dated Pemberton asking prices with the Silverado high bids, then use the Equipment Valuer to choose two dates for one listing. The lot worksheet lets you compare the bid, premium and pickup charges included in a tax estimate. [Equipment finder](https://getavlu.com/#deal-finder) · [Buying cases](https://getavlu.com/#case-observations) · [Current status](STATUS_SNAPSHOT.md#published-application)
 
 [Open the published tracker](https://getavlu.com/#market-engine) · [How I built the two layers](AUCTION_MARKET_ENGINE.md) · [Comparison against competitors](COMPETITIVE_MATRIX.md).
 
