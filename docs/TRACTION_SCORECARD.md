@@ -9,7 +9,7 @@ This is a deliberately conservative, dated scorecard. It is not connected to the
 
 | Category | Dated record | What I can honestly claim |
 | --- | --- | --- |
-| Published equipment finder and Auction Market Tracker | Application v2.95.0, checked December 16 | Dated asks and bids, per-item scenarios, comparable sales and pickup cost worksheets. [Working application](https://getavlu.com/#deal-finder) |
+| Published equipment finder and Auction Market Tracker | Application v2.96.0, checked December 17 | Dated asks and bids, per-item scenarios, comparable sales and pickup cost worksheets. [Working application](https://getavlu.com/#deal-finder) |
 | Private acquisition engine | Source and test evidence | The public showcase contains a fictional buyer demo. Private owner acceptance and realized resale profit require their own records. |
 | Actual public-source coverage | October 22 verification: eight families, 66 eligible cohorts, two of three pages | Partial reviewed-source sample, not total market or verified exact-asset profit |
 | Formula audit | 150 rows | Zero reported arithmetic mismatches; seven advanced to "test deeper"; zero real purchase approvals |

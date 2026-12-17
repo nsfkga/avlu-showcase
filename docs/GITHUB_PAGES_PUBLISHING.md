@@ -1,8 +1,8 @@
 # AvLü™ GitHub Pages publishing
 
-**Source readiness v2.11.0 | December 16, 2026 | Owner: Nathaniel Schroeder**
+**Source readiness v2.12.0 | December 17, 2026 | Owner: Nathaniel Schroeder**
 
-The working AvLü application v2.95.0 runs at getavlu.com. This repository contains the separate static showcase. Its link and build checks cover the files prepared for GitHub Pages. [Application status](https://getavlu.com/api/health) · [Equipment finder](https://getavlu.com/#deal-finder)
+The working AvLü application v2.96.0 runs at getavlu.com. This repository contains the separate static showcase. Its link and build checks cover the files prepared for GitHub Pages. [Application status](https://getavlu.com/api/health) · [Equipment finder](https://getavlu.com/#deal-finder)
 
 ## What this means
 

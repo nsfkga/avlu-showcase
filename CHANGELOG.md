@@ -3,6 +3,10 @@
 **Owner: Nathaniel Schroeder**  
 All public showcase releases follow Semantic Versioning.
 
+## [2.12.0] - 2026-12-17
+
+The public tour links to equipment record comparisons, searchable charts and field step cards in AvLü v2.96.0. [Resale example](https://getavlu.com/guides/resale#guide-facts) · [Loader field guide](https://getavlu.com/guides/loader-fit)
+
 ## [2.11.0] - 2026-12-16
 
 The showcase links directly to the English and Spanish directories in AvLü v2.95.0. Mobile readers can open a guide, equipment case or auction report from a single index. [Working application](https://getavlu.com/explore)

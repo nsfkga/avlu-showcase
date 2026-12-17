@@ -11,7 +11,7 @@ AvLü is acquisition intelligence for people evaluating used vehicles, equipment
 
 ## Current buyer workflow
 
-Application **v2.95.0** connects a reported price to its machine, price type and date. Buyers can compare resale scenarios, enter pickup costs and request access to the supporting auction source. [Equipment finder](https://getavlu.com/#deal-finder) · [Source access](https://getavlu.com/feedback?offer=market-source-access#feedback)
+Application **v2.96.0** connects a reported price to its machine, price type and date. Buyers can compare resale scenarios, enter pickup costs and request access to the supporting auction source. [Equipment finder](https://getavlu.com/#deal-finder) · [Source access](https://getavlu.com/feedback?offer=market-source-access#feedback)
 
 ## October 2026 engineering and capture record
 

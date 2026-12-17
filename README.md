@@ -1,6 +1,6 @@
 # AvLü™ | Purchase intelligence for Marketplace, equipment, and auctions
 
-**Public investor and technical showcase | v2.11.0 | December 16, 2026**
+**Public investor and technical showcase | v2.12.0 | December 17, 2026**
 **Created and owned by Nathaniel Schroeder**
 
 [Investor tour](investors.html) · [Working prototype](https://getavlu.com) · [Printable pitch](pitch.html) · [Competitive assessment](docs/COMPETITIVE_MATRIX.md) · [Pricing](docs/PRICING_REVENUE.md) · [Funding plan](docs/FUNDING_PLAN.md)
@@ -70,8 +70,8 @@ Research categories include root rakes, pallet forks, buckets, blades, snow push
 
 | Area | Recorded position | Interpretation |
 | --- | --- | --- |
-| Published equipment deal finder and Auction Market Tracker | Application **v2.95.0**, checked December 16, 2026 | Buyer guides, resale scenarios, auction reports and equipment cases are indexed in [English](https://getavlu.com/explore) and [Spanish](https://getavlu.com/es/explorar). [Live application status](https://getavlu.com/api/health) |
-| Public showcase | v2.11.0 | Independently authored product tour, fictional demo and investor materials. The working application has its own release history. |
+| Published equipment deal finder and Auction Market Tracker | Application **v2.96.0**, checked December 17, 2026 | Compare two equipment records, find figures by caption or print a single field step. Browse buyer guides and market reports in [English](https://getavlu.com/explore) and [Spanish](https://getavlu.com/es/explorar). [Live application status](https://getavlu.com/api/health) |
+| Public showcase | v2.12.0 | Independently authored product tour, fictional demo and investor materials. The working application has its own release history. |
 | Owner Resale and private Auction Intelligence | Preserved private development branches and source-tested logic | Forecast/decision history exists; authenticated owner deployment, buying and autonomous-worker release remain gated |
 | Historical arithmetic audit | 150 rows; zero reported mismatches; seven advanced for further investigation | Calculation consistency for audited inputs, not trading profit |
 | Synthetic regression | 2,000 fictional cases and 48,000 passing assertions | Software testing, not real acquisitions |

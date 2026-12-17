@@ -1,6 +1,6 @@
 # AvLü™ | The investment case
 
-**Investor message revision v2.11.0 | December 16, 2026**
+**Investor message revision v2.12.0 | December 17, 2026**
 **Founder and owner: Nathaniel Schroeder**
 
 ## What AvLü is
@@ -22,7 +22,7 @@ General AI can interpret listings and calculate conditional margins. AvLü has a
 
 As of October 22, 2026, the **published v2.18.6 tracker** had recorded eight equipment families and 66 eligible filter cohorts in a real production acceptance, with two of three source pages covered. Those are real observations in a **partial, source-specific sample**, not 66 verified transactions by AvLü.
 
-The published v2.95.0 finder connects listing observations to buyer-entered resale scenarios and pickup costs. Private underwriting and customer outcomes require their own evidence. [Buying cases](https://getavlu.com/#case-observations) · [Release status](STATUS_SNAPSHOT.md#published-application)
+The published v2.96.0 finder connects listing observations to buyer-entered resale scenarios and pickup costs. Private underwriting and customer outcomes require their own evidence. [Buying cases](https://getavlu.com/#case-observations) · [Release status](STATUS_SNAPSHOT.md#published-application)
 
 [Full built engine overview](AUCTION_MARKET_ENGINE.md).
 
@@ -55,7 +55,7 @@ The next commercial test is a paid comparison against the buyer's existing proce
 | Evidence | Meaning |
 | --- | --- |
 | Working web prototype and private owner baseline | A developed application, not every later feature deployed |
-| Published equipment finder and Auction Market Tracker v2.95.0 | Dated price evidence, comparable sales, buyer scenarios and pickup cost estimates. |
+| Published equipment finder and Auction Market Tracker v2.96.0 | Dated price evidence, comparable sales, buyer scenarios and pickup cost estimates. |
 | Verified October 22 partial capture | Eight observed families, 66 eligible cohorts, two of three source pages; not a nationwide price survey |
 | 150-row historical audit; zero reported arithmetic mismatches | Consistent calculations for the audited inputs |
 | 2,000 fictional regression cases; 48,000 assertions | Software QA, not actual trades |
