@@ -1,15 +1,18 @@
 # AvLü™ | Application and showcase status
 
-**Checked December 17, 2026 | Public showcase v2.13.0**
+**Checked December 17, 2026 | Public showcase v2.14.0**
 **Owner: Nathaniel Schroeder**  
 **This is a release/evidence snapshot, not a live database report.**
 
 ## Published application
 
-The working site served **AvLü v2.97.0** on December 17, 2026. Open an equipment listing to inspect the recorded price, model resale scenarios and identify the next check. The investor showcase tracks its own version. [Live application status](https://getavlu.com/api/health) · [Equipment finder](https://getavlu.com/#deal-finder)
+The working site served **AvLü v2.98.0** on December 17, 2026. Open an equipment listing to inspect the recorded price, model resale scenarios and identify the next check. The investor showcase tracks its own version. [Live application status](https://getavlu.com/api/health) · [Equipment finder](https://getavlu.com/#deal-finder)
 
 | What to inspect | Where to open it |
 | --- | --- |
+| Choose equipment to inspect and check visit timing against published closings. | [Plan a visit](https://getavlu.com/inspection-planner) |
+| Save a component finding and repair quote for offline review. | [Machine field sheet](https://getavlu.com/tools/field/rake-10995#field-findings) |
+| Compare two buyer prices with each other and with exact-model hammer results. | [Equipment model prices](https://getavlu.com/market/model-prices) |
 | Save a public observation and set your next review date. | [Equipment shortlist](https://getavlu.com/shortlist) |
 | Compare the charges for moving one piece of equipment. | [Freight quotes](https://getavlu.com/guides/pickup-costs#freight-quotes) |
 | Estimate seller proceeds and the sale price needed for a chosen profit. | [Resale worksheet](https://getavlu.com/guides/resale#seller-fees) |

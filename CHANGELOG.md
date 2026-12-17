@@ -3,6 +3,10 @@
 **Owner: Nathaniel Schroeder**  
 All public showcase releases follow Semantic Versioning.
 
+## [2.14.0] - 2026-12-17
+
+The buyer tour now follows a visit from its published closing date to a machine-specific findings sheet. The model-price example compares two separately labeled buyer prices with historical hammer results. [Inspection planner](https://getavlu.com/inspection-planner) · [Model prices](https://getavlu.com/market/model-prices)
+
 ## [2.13.0] - 2026-12-17
 
 Follow a machine from its dated listing into a buyer’s shortlist. The public tour now includes carrier quote comparisons and estimated proceeds after seller fees. [Equipment shortlist](https://getavlu.com/shortlist) · [Buyer worksheets](https://getavlu.com/guides)
