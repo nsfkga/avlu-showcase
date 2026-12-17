@@ -3,6 +3,10 @@
 **Owner: Nathaniel Schroeder**  
 All public showcase releases follow Semantic Versioning.
 
+## [2.13.0] - 2026-12-17
+
+Follow a machine from its dated listing into a buyer’s shortlist. The public tour now includes carrier quote comparisons and estimated proceeds after seller fees. [Equipment shortlist](https://getavlu.com/shortlist) · [Buyer worksheets](https://getavlu.com/guides)
+
 ## [2.12.0] - 2026-12-17
 
 The public tour links to equipment record comparisons, searchable charts and field step cards in AvLü v2.96.0. [Resale example](https://getavlu.com/guides/resale#guide-facts) · [Loader field guide](https://getavlu.com/guides/loader-fit)

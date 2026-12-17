@@ -1,7 +1,7 @@
 {
   "name": "avlu-showcase",
-  "version": "2.12.0",
-  "publishedApplicationVersion": "2.96.0",
+  "version": "2.13.0",
+  "publishedApplicationVersion": "2.97.0",
   "private": true,
   "description": "Public showcase of the AvLü equipment deal finder, auction market history and buyer cost review",
   "author": "Nathaniel Schroeder",

@@ -1,15 +1,18 @@
 # AvLü™ | Application and showcase status
 
-**Checked December 17, 2026 | Public showcase v2.12.0**
+**Checked December 17, 2026 | Public showcase v2.13.0**
 **Owner: Nathaniel Schroeder**  
 **This is a release/evidence snapshot, not a live database report.**
 
 ## Published application
 
-The working site served **AvLü v2.96.0** on December 17, 2026. Open an equipment listing to inspect the recorded price, model resale scenarios and identify the next check. The investor showcase tracks its own version. [Live application status](https://getavlu.com/api/health) · [Equipment finder](https://getavlu.com/#deal-finder)
+The working site served **AvLü v2.97.0** on December 17, 2026. Open an equipment listing to inspect the recorded price, model resale scenarios and identify the next check. The investor showcase tracks its own version. [Live application status](https://getavlu.com/api/health) · [Equipment finder](https://getavlu.com/#deal-finder)
 
 | What to inspect | Where to open it |
 | --- | --- |
+| Save a public observation and set your next review date. | [Equipment shortlist](https://getavlu.com/shortlist) |
+| Compare the charges for moving one piece of equipment. | [Freight quotes](https://getavlu.com/guides/pickup-costs#freight-quotes) |
+| Estimate seller proceeds and the sale price needed for a chosen profit. | [Resale worksheet](https://getavlu.com/guides/resale#seller-fees) |
 | Find a guide, report or field case in either directory | [English](https://getavlu.com/explore) · [Español](https://getavlu.com/es/explorar) |
 | Enter a buyer’s proposed discount and compare the resulting proceeds with the illustrative example costs. | [Resale guide](https://getavlu.com/guides/resale#offer-discount) |
 | Compare attachment and coupler tape readings in either unit and print the checks still outstanding. | [Loader fit guide](https://getavlu.com/guides/loader-fit#fit-pair) |

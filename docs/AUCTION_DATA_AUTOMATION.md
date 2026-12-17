@@ -4,7 +4,7 @@
 
 ## What is published now, versus the next autonomy milestone
 
-**Published buyer application.** In v2.96.0, the tracker shows dated auction observations and sample coverage. Buyers can request supporting source access through AvLü. The October 22 sample covered eight equipment families and 66 cohorts. [Auction market reports](https://getavlu.com/market/comparable-sales) · [Source access](https://getavlu.com/feedback?offer=market-source-access#feedback)
+**Published buyer application.** In v2.97.0, the tracker shows dated auction observations and sample coverage. Buyers can request supporting source access through AvLü. The October 22 sample covered eight equipment families and 66 cohorts. [Auction market reports](https://getavlu.com/market/comparable-sales) · [Source access](https://getavlu.com/feedback?offer=market-source-access#feedback)
 
 **Private source tested, not owner-released:** Auction Intelligence source-policy control, classified observations, non-executable complete-cost review and HOLD decisions, recorded forecasts/outcomes, revisioned storage, private restore and bounded scheduler/worker logic.
 
