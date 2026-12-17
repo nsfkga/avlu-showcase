@@ -5,7 +5,7 @@
 
 ## The concise investor comparison
 
-AvLü v2.94.0 lets buyers inspect a recorded ask or high bid, compare retained results and enter their own costs before an offer. The competitor capabilities below were reviewed in October. [Equipment finder](https://getavlu.com/#deal-finder)
+AvLü v2.95.0 lets buyers inspect a recorded ask or high bid, compare retained results and enter their own costs before an offer. The competitor capabilities below were reviewed in October. [Equipment finder](https://getavlu.com/#deal-finder)
 
 A general AI tool can provide analyses and code, while competitors already provide extensive equipment data. The specific product opportunity is combining **a buyer-facing source-observation history with an evidence-sensitive acquisition process** for under-documented equipment and private-sale inventory.
 

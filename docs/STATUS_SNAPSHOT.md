@@ -1,15 +1,16 @@
 # AvLü™ | Application and showcase status
 
-**Checked December 16, 2026 | Public showcase v2.10.0**
+**Checked December 16, 2026 | Public showcase v2.11.0**
 **Owner: Nathaniel Schroeder**  
 **This is a release/evidence snapshot, not a live database report.**
 
 ## Published application
 
-The working site served **AvLü v2.94.0** on December 16, 2026. Open an equipment listing to inspect the recorded price, model resale scenarios and identify the next check. The investor showcase tracks its own version. [Live application status](https://getavlu.com/api/health) · [Equipment finder](https://getavlu.com/#deal-finder)
+The working site served **AvLü v2.95.0** on December 16, 2026. Open an equipment listing to inspect the recorded price, model resale scenarios and identify the next check. The investor showcase tracks its own version. [Live application status](https://getavlu.com/api/health) · [Equipment finder](https://getavlu.com/#deal-finder)
 
 | What to inspect | Where to open it |
 | --- | --- |
+| Find a guide, report or field case in either directory | [English](https://getavlu.com/explore) · [Español](https://getavlu.com/es/explorar) |
 | Enter a buyer’s proposed discount and compare the resulting proceeds with the illustrative example costs. | [Resale guide](https://getavlu.com/guides/resale#offer-discount) |
 | Compare attachment and coupler tape readings in either unit and print the checks still outstanding. | [Loader fit guide](https://getavlu.com/guides/loader-fit#fit-pair) |
 | Listen to three parts of the Jeep start attempt and print a timestamped note for each. | [Audio guide](https://getavlu.com/guides/engine-audio#listen-passages) |
