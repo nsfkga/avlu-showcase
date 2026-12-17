@@ -1,6 +1,6 @@
 # AvLü™ | The Auction Market Engine I Built
 
-**Public product and investor briefing | v1.1.0 | December 13, 2026**
+**Public product and investor briefing | v1.1.0 | December 16, 2026**
 **Creator and owner: Nathaniel Schroeder**
 
 ## What is AvLü?
@@ -11,7 +11,7 @@ AvLü is acquisition intelligence for people evaluating used vehicles, equipment
 
 ## Current buyer workflow
 
-Application **v2.92.0** connects a reported price to its machine, price type and date. Buyers can compare resale scenarios, enter pickup costs and request access to the supporting auction source. [Equipment finder](https://getavlu.com/#deal-finder) · [Source access](https://getavlu.com/feedback?offer=market-source-access#feedback)
+Application **v2.93.0** connects a reported price to its machine, price type and date. Buyers can compare resale scenarios, enter pickup costs and request access to the supporting auction source. [Equipment finder](https://getavlu.com/#deal-finder) · [Source access](https://getavlu.com/feedback?offer=market-source-access#feedback)
 
 ## October 2026 engineering and capture record
 

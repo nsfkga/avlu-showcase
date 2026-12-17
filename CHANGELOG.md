@@ -3,6 +3,10 @@
 **Owner: Nathaniel Schroeder**  
 All public showcase releases follow Semantic Versioning.
 
+## [2.9.0] - 2026-12-16
+
+The public investor tour now opens the resale target calculator, the field checklist, and sample coverage in auction comparisons. The working application is v2.93.0. [Live application](https://getavlu.com) · [Public examples](docs/STATUS_SNAPSHOT.md#published-application)
+
 ## [2.8.0] - 2026-12-13
 
 Updated the investor tour, pitch and release guides for the published v2.92.0 application. Buyers can inspect a machine’s price against their budget, compare a dealer’s quote with its allowance, and follow each period’s lot count into the auction evidence.

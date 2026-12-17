@@ -1,6 +1,6 @@
 # AvLü™ | Evidence, traction and missing proof
 
-**Public snapshot | December 13, 2026 | v1.2.0**
+**Public snapshot | December 16, 2026 | v1.2.0**
 **Founder and owner: Nathaniel Schroeder**
 
 This is a deliberately conservative, dated scorecard. It is not connected to the private production database or automatically synchronized with GitHub workflow runs.
@@ -9,7 +9,7 @@ This is a deliberately conservative, dated scorecard. It is not connected to the
 
 | Category | Dated record | What I can honestly claim |
 | --- | --- | --- |
-| Published equipment finder and Auction Market Tracker | Application v2.92.0, checked December 13 | Dated asks and bids, per-item scenarios, comparable sales and pickup cost worksheets. [Working application](https://getavlu.com/#deal-finder) |
+| Published equipment finder and Auction Market Tracker | Application v2.93.0, checked December 16 | Dated asks and bids, per-item scenarios, comparable sales and pickup cost worksheets. [Working application](https://getavlu.com/#deal-finder) |
 | Private acquisition engine | Source and test evidence | The public showcase contains a fictional buyer demo. Private owner acceptance and realized resale profit require their own records. |
 | Actual public-source coverage | October 22 verification: eight families, 66 eligible cohorts, two of three pages | Partial reviewed-source sample, not total market or verified exact-asset profit |
 | Formula audit | 150 rows | Zero reported arithmetic mismatches; seven advanced to "test deeper"; zero real purchase approvals |

@@ -1,15 +1,18 @@
 # AvLü™ | Application and showcase status
 
-**Checked December 13, 2026 | Public showcase v2.8.0**
+**Checked December 16, 2026 | Public showcase v2.9.0**
 **Owner: Nathaniel Schroeder**  
 **This is a release/evidence snapshot, not a live database report.**
 
 ## Published application
 
-The working site served **AvLü v2.92.0** on December 13, 2026. Open an equipment listing to inspect the recorded price, model resale scenarios and identify the next check. The investor showcase tracks its own version. [Live application status](https://getavlu.com/api/health) · [Equipment finder](https://getavlu.com/#deal-finder)
+The working site served **AvLü v2.93.0** on December 16, 2026. Open an equipment listing to inspect the recorded price, model resale scenarios and identify the next check. The investor showcase tracks its own version. [Live application status](https://getavlu.com/api/health) · [Equipment finder](https://getavlu.com/#deal-finder)
 
 | What to inspect | Where to open it |
 | --- | --- |
+| Enter a desired profit and inspect the required sale price, total cost and selling fee. | [Resale target calculator](https://getavlu.com/#fee-study) |
+| Mark the walkaround checks and print the full field notes for an inspection. | [Walkaround checklist](https://getavlu.com/guides/field-check#walk-title) |
+| Compare manufacturer lot counts or see the shortfall in evidence on two auction dates. | [Manufacturer comparison](https://getavlu.com/market/compare-makes) · [Auction date comparison](https://getavlu.com/market/compare-auction-dates) |
 | Compare a machine’s asking price or high bid with your budget and see the dollar difference before other costs. | [Equipment finder](https://getavlu.com/#deal-finder) |
 | See the parts, labor and other charges on a written quote. A blank field stays unpriced and a recorded zero displays $0. | [Dealer quotes](https://getavlu.com/dealer-validation.html) |
 | Open a month or quarter to inspect its lot count. Thin samples have striped bars and withhold the median. | [Auction price history](https://getavlu.com/market/auction-price-history#period-volume) |

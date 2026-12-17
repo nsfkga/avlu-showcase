@@ -1,6 +1,6 @@
 # AvLü™ | Built auction intelligence, not another price chatbot
 
-**Public investor differentiation | v2.8.0 | December 13, 2026**
+**Public investor differentiation | v2.9.0 | December 16, 2026**
 **Created and owned by Nathaniel Schroeder**
 
 ## What AvLü is
@@ -15,7 +15,7 @@ The software is built around **the decision before the purchase**: what the spec
 
 | Layer | Observed engineering result | Release boundary |
 | --- | --- | --- |
-| **Equipment finder and Auction Market Tracker** | Dated asks and high bids, pickup costs, sale comparisons and proof questions | Published application v2.92.0, checked December 13, 2026. [Equipment finder](https://getavlu.com/#deal-finder) |
+| **Equipment finder and Auction Market Tracker** | Dated asks and high bids, pickup costs, sale comparisons and proof questions | Published application v2.93.0, checked December 16, 2026. [Equipment finder](https://getavlu.com/#deal-finder) |
 | **Source collection and coverage** | Approved sources, dated observations and reported coverage | Buyers can inspect report dates and request source access through AvLü. |
 | **Private Auction Intelligence Engine** | Source policies, asset/listing/observation records, conditional costs, missing-cost HOLD, forecast snapshots, private restore controls, outcomes and calibration calculations | Source and isolated verification; not production owner accepted or buying enabled |
 | **Comparable sales** | Review eligible observations and missing sale dates | [Public comparable-sales review](https://getavlu.com/market/comparable-sales) |
@@ -76,7 +76,7 @@ Those benefits require fair paid pilots, not marketing adjectives. Compare the b
 
 ## The honest product boundary
 
-- The published v2.92.0 finder connects each listing to its dated evidence, next check and buyer-entered costs. [Equipment finder](https://getavlu.com/#deal-finder)
+- The published v2.93.0 finder connects each listing to its dated evidence, next check and buyer-entered costs. [Equipment finder](https://getavlu.com/#deal-finder)
 - **Developed/tested privately:** Evidence and economic gates, source policies, source records, forecasts, outcome/calibration structure and disabled private worker pathways.
 - Individual observed prices and dated aggregate medians answer different questions. A buyer needs a comparable configuration and documented settlement to support a resale outcome.
 - **Still missing:** Broad licensed coverage, enough exact matched realized-profit cases, measured superiority to incumbent workflows, paid recurring traction and production owner acceptance.
