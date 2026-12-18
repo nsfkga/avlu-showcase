@@ -1,15 +1,17 @@
 # AvLü™ | Application and showcase status
 
-**Checked December 17, 2026 | Public showcase v2.14.0**
+**Checked December 18, 2026 | Public showcase v2.15.0**
 **Owner: Nathaniel Schroeder**  
 **This is a release/evidence snapshot, not a live database report.**
 
 ## Published application
 
-The working site served **AvLü v2.98.0** on December 17, 2026. Open an equipment listing to inspect the recorded price, model resale scenarios and identify the next check. The investor showcase tracks its own version. [Live application status](https://getavlu.com/api/health) · [Equipment finder](https://getavlu.com/#deal-finder)
+The working site served **AvLü v2.99.0** on December 18, 2026. Open an equipment listing to inspect the recorded price, model resale scenarios and identify the next check. The investor showcase tracks its own version. [Live application status](https://getavlu.com/api/health) · [Equipment finder](https://getavlu.com/#deal-finder)
 
 | What to inspect | Where to open it |
 | --- | --- |
+| Compare two machines, enter separate transport quotes or transfer selected observations to another device. | [Equipment shortlist](https://getavlu.com/shortlist) |
+| Compare rental and purchase cash requirements and estimated job costs. | [English worksheet](https://getavlu.com/rent-or-buy) · [Hoja en español](https://getavlu.com/es/alquilar-o-comprar) |
 | Choose equipment to inspect and check visit timing against published closings. | [Plan a visit](https://getavlu.com/inspection-planner) |
 | Save a component finding and repair quote for offline review. | [Machine field sheet](https://getavlu.com/tools/field/rake-10995#field-findings) |
 | Compare two buyer prices with each other and with exact-model hammer results. | [Equipment model prices](https://getavlu.com/market/model-prices) |

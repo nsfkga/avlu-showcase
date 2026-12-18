@@ -1,6 +1,6 @@
 # AvLü™ | The investment case
 
-**Investor message revision v2.14.0 | December 17, 2026**
+**Investor message revision v2.15.0 | December 18, 2026**
 **Founder and owner: Nathaniel Schroeder**
 
 ## What AvLü is
@@ -55,7 +55,7 @@ The next commercial test is a paid comparison against the buyer's existing proce
 | Evidence | Meaning |
 | --- | --- |
 | Working web prototype and private owner baseline | A developed application, not every later feature deployed |
-| Published equipment finder and Auction Market Tracker v2.98.0 | Dated price evidence, comparable sales, buyer scenarios and pickup cost estimates. |
+| Published equipment finder and Auction Market Tracker v2.99.0 | Dated price evidence, comparable sales, buyer scenarios and pickup cost estimates. |
 | Verified October 22 partial capture | Eight observed families, 66 eligible cohorts, two of three source pages; not a nationwide price survey |
 | 150-row historical audit; zero reported arithmetic mismatches | Consistent calculations for the audited inputs |
 | 2,000 fictional regression cases; 48,000 assertions | Software QA, not actual trades |

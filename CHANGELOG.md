@@ -3,6 +3,10 @@
 **Owner: Nathaniel Schroeder**  
 All public showcase releases follow Semantic Versioning.
 
+## [2.15.0] - 2026-12-18
+
+The buyer tour follows two saved machines through a transport comparison. A new bilingual worksheet shows how rental quotes, deposits and expected resale affect cash requirements and job cost. Buyers can also move a selected shortlist between devices. [Equipment shortlist](https://getavlu.com/shortlist) · [English](https://getavlu.com/rent-or-buy) · [Español](https://getavlu.com/es/alquilar-o-comprar)
+
 ## [2.14.0] - 2026-12-17
 
 The buyer tour now follows a visit from its published closing date to a machine-specific findings sheet. The model-price example compares two separately labeled buyer prices with historical hammer results. [Inspection planner](https://getavlu.com/inspection-planner) · [Model prices](https://getavlu.com/market/model-prices)

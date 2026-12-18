@@ -1,6 +1,6 @@
 # AvLü™ | Purchase intelligence for Marketplace, equipment, and auctions
 
-**Public investor and technical showcase | v2.14.0 | December 17, 2026**
+**Public investor and technical showcase | v2.15.0 | December 18, 2026**
 **Created and owned by Nathaniel Schroeder**
 
 [Investor tour](investors.html) · [Working prototype](https://getavlu.com) · [Printable pitch](pitch.html) · [Competitive assessment](docs/COMPETITIVE_MATRIX.md) · [Pricing](docs/PRICING_REVENUE.md) · [Funding plan](docs/FUNDING_PLAN.md)
@@ -8,6 +8,8 @@
 ## What AvLü is
 
 **I built AvLü to help buyers decide what inventory is worth pursuing, what the entire acquisition would cost and what evidence they still need before committing capital.** It supports used vehicles, agricultural equipment and attachments discovered on **Facebook Marketplace, at auctions, from dealers and through private sellers**.
+
+A buyer with two machines on a shortlist can compare transport quotes and see which machine costs less to bring home. For a single job, the rental worksheet compares the cash due upfront with the estimated cost after resale. [Compare saved machines](https://getavlu.com/shortlist) · [Rent or buy](https://getavlu.com/rent-or-buy) · [Alquilar o comprar](https://getavlu.com/es/alquilar-o-comprar)
 
 Buyers can enter a profit target and see the sale price it requires after fees. They can compare costs across machines, print a walkaround with their field notes, and inspect the lot counts behind an auction comparison. [Resale calculator](https://getavlu.com/#fee-study) · [Field checklist](https://getavlu.com/guides/field-check#walk-title) · [Auction date comparison](https://getavlu.com/market/compare-auction-dates)
 
@@ -70,8 +72,8 @@ Research categories include root rakes, pallet forks, buckets, blades, snow push
 
 | Area | Recorded position | Interpretation |
 | --- | --- | --- |
-| Published equipment deal finder and Auction Market Tracker | Application **v2.98.0**, checked December 17, 2026 | Plan a visit, record a repair quote and compare two prices for the same model. [Inspection planner](https://getavlu.com/inspection-planner) · [Equipment model prices](https://getavlu.com/market/model-prices). Browse buyer guides and market reports in [English](https://getavlu.com/explore) and [Spanish](https://getavlu.com/es/explorar). [Live application status](https://getavlu.com/api/health) |
-| Public showcase | v2.14.0 | Independently authored product tour, fictional demo and investor materials. The working application has its own release history. |
+| Published equipment deal finder and Auction Market Tracker | Application **v2.99.0**, checked December 18, 2026 | Plan a visit, record a repair quote and compare two prices for the same model. [Inspection planner](https://getavlu.com/inspection-planner) · [Equipment model prices](https://getavlu.com/market/model-prices). Browse buyer guides and market reports in [English](https://getavlu.com/explore) and [Spanish](https://getavlu.com/es/explorar). [Live application status](https://getavlu.com/api/health) |
+| Public showcase | v2.15.0 | Independently authored product tour, fictional demo and investor materials. The working application has its own release history. |
 | Owner Resale and private Auction Intelligence | Preserved private development branches and source-tested logic | Forecast/decision history exists; authenticated owner deployment, buying and autonomous-worker release remain gated |
 | Historical arithmetic audit | 150 rows; zero reported mismatches; seven advanced for further investigation | Calculation consistency for audited inputs, not trading profit |
 | Synthetic regression | 2,000 fictional cases and 48,000 passing assertions | Software testing, not real acquisitions |
